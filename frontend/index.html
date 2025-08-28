@@ -1,12 +1,255 @@
-<!doctype html>
-<html lang="en">
-  <head>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ForeverDocs</title>
-  </head>
-  <body class="bg-carbon text-ink">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    <title>ForeverDocs - Protect Your Family's Legacy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f0f;
+            color: #f5f5f5;
+        }
+        .bg-gradient-custom {
+            background-image: linear-gradient(to bottom, #0f0f0f, rgba(23, 23, 23, 0.2));
+        }
+        .card {
+            background-color: rgba(23, 23, 23, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+            padding: 2rem;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .btn-gold {
+            background-color: #ffd700;
+            color: #0f0f0f;
+        }
+        .btn-gold:hover {
+            opacity: 0.9;
+        }
+        .btn-outline {
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .btn-outline:hover {
+            background-color: rgba(23, 23, 23, 1);
+        }
+        .text-gold {
+            color: #ffd700;
+        }
+        .text-muted {
+            color: #b5b5b5;
+        }
+    </style>
+</head>
+<body class="bg-gradient-custom">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 backdrop-blur-lg bg-black/50 border-b border-white/10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-extrabold">ForeverDocs</a>
+            <div class="hidden md:flex items-center space-x-6 text-sm">
+                <a href="#waitlist" class="text-muted hover:text-white">Waitlist</a>
+                <a href="#ambassador" class="text-muted hover:text-white">Ambassador</a>
+                <a href="#sponsor" class="text-muted hover:text-white">Sponsor</a>
+                <a href="#problem" class="text-muted hover:text-white">The Problem</a>
+                <a href="#solution" class="text-muted hover:text-white">Our Solution</a>
+            </div>
+            <div class="md:hidden">
+                <a href="#waitlist" class="btn btn-gold">Join</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="container mx-auto px-6 py-16 sm:py-24 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-6">
+                    Keep Your Family's <span class="text-gold">Important Papers</span> Safe Forever
+                </h1>
+                <p class="text-lg sm:text-xl text-muted mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Don't let your family lose their home because of missing documents.
+                    ForeverDocs helps Black families organize and protect their wills, deeds,
+                    and insurance papers so they never get lost.
+                </p>
+                <a href="#waitlist" class="btn btn-gold text-lg">Protect Your Family Now</a>
+                <p class="text-sm text-muted mt-4">
+                    ✅ Always free for families • 🔒 Your information stays private • 📞 Real people to help you
+                </p>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="problem" class="py-16 bg-red-500/5">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4">Why Black Families Lose Their Property</h2>
+                    <p class="text-muted max-w-2xl mx-auto">
+                        It's not about not having documents. It's about what happens when they go missing at the worst possible time.
+                    </p>
+                </div>
+                <div class="grid lg:grid-cols-3 gap-8 items-start">
+                    <div class="lg:col-span-1 space-y-6">
+                        <div class="card p-6 text-center border-red-500/20">
+                            <div class="text-2xl font-bold text-red-400 mb-2">1 in 3</div>
+                            <div class="text-sm font-medium mb-2">Black families at risk of losing property</div>
+                            <div class="text-xs text-muted">USDA Study</div>
+                        </div>
+                        <div class="card p-6 text-center border-red-500/20">
+                            <div class="text-2xl font-bold text-red-400 mb-2">$156,000</div>
+                            <div class="text-sm font-medium mb-2">Average wealth lost per family</div>
+                            <div class="text-xs text-muted">Federal Reserve</div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 card p-8">
+                        <div class="text-4xl text-gold mb-4">💔</div>
+                        <blockquote class="text-lg leading-relaxed mb-4">
+                            "My grandmother lost her property because we couldn't find her will when she passed. ForeverDocs would have saved our family home."
+                        </blockquote>
+                        <div>
+                            <cite class="font-semibold not-italic">Maria Johnson</cite>
+                            <p class="text-sm text-muted">Nashville, TN</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Section -->
+        <section id="solution" class="py-16">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4">Your Family's Digital Safe Deposit Box</h2>
+                    <p class="text-muted max-w-2xl mx-auto">
+                        Simple, secure document protection that works like your phone's camera. No complicated technology—just peace of mind.
+                    </p>
+                </div>
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="flex gap-4 items-start">
+                            <div class="w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0 mt-1">1</div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Take Photos of Your Documents</h4>
+                                <p class="text-sm text-muted">Use your phone to photograph your will, deed, and insurance papers. Easy as taking a selfie.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <div class="w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0 mt-1">2</div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Tell Us Who Should Get Them</h4>
+                                <p class="text-sm text-muted">List family or trusted friends who should be able to access these documents if something happens to you.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <div class="w-8 h-8 bg-emerald-400 text-black rounded-full flex items-center justify-center font-bold text-sm flex-shrink-0 mt-1">3</div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Rest Easy—Everything's Protected</h4>
+                                <p class="text-sm text-muted">Your documents are safely stored and your family will never lose them. No matter what happens.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card p-8 bg-gradient-to-br from-emerald-500/10 to-gold/10 border-emerald-500/20 text-center">
+                        <div class="text-4xl mb-4">📱</div>
+                        <h3 class="text-lg font-semibold mb-2">As Easy As Your Phone</h3>
+                        <p class="text-sm text-muted">If you can take a photo and send a text, you can use ForeverDocs. No apps to download, no complicated passwords.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Trust Section -->
+        <section id="community" class="py-16 bg-emerald-500/5">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8">Trusted by Your Community</h2>
+                <div class="grid sm:grid-cols-3 gap-8">
+                    <div class="card p-6">
+                        <div class="text-3xl mb-4">⛪</div>
+                        <h3 class="font-semibold mb-2">Church Leaders</h3>
+                        <p class="text-sm text-muted">Pastors recommend ForeverDocs to help their congregations protect their families.</p>
+                    </div>
+                    <div class="card p-6">
+                        <div class="text-3xl mb-4">💼</div>
+                        <h3 class="font-semibold mb-2">Funeral Directors</h3>
+                        <p class="text-sm text-muted">They see families struggle with missing documents and trust us to prevent this pain.</p>
+                    </div>
+                    <div class="card p-6">
+                        <div class="text-3xl mb-4">✂️</div>
+                        <h3 class="font-semibold mb-2">Community Centers</h3>
+                        <p class="text-sm text-muted">Barber shops and beauty salons share ForeverDocs because they care about their neighbors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Waitlist Section -->
+        <section id="waitlist" class="py-16">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto card text-center">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4">Join the Waitlist</h2>
+                    <p class="text-muted max-w-2xl mx-auto mb-6">
+                        Be the first to know when ForeverDocs launches in your area. Get a secure invite for the pilot program.
+                    </p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc0lPlU53FRQi5URf_PZbRzwYhPkv2UIgJNH2AAxS27xRX2aw/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                        Open Waitlist Form
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Ambassador Section -->
+        <section id="ambassador" class="py-16 bg-gray-900/50">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto card text-center">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4">Become an Ambassador</h2>
+                    <p class="text-muted max-w-2xl mx-auto mb-6">
+                        Help families in your church, neighborhood, or community secure their vital documents and protect their homes.
+                    </p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe39Qi4wSf1wsGYmPsw_ewWGX6aYGORt7Wp8QQPTVNV4X317Q/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                        Open Ambassador Form
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sponsor Section -->
+        <section id="sponsor" class="py-16">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto card text-center">
+                    <h2 class="text-2xl sm:text-3xl font-bold mb-4">Sponsor a Family</h2>
+                    <p class="text-muted max-w-2xl mx-auto mb-6">
+                        Fund document preparation and vault setup for families at risk of losing property due to missing paperwork.
+                    </p>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfbY2KWdqfIN_QowhT5lK4IWxGuysHbDF1wJBiqyRIwN-9QuA/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                        Open Sponsor Form
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10">
+        <div class="container mx-auto px-6 py-10 text-center text-sm text-muted">
+            <p class="font-semibold text-white mb-2">ForeverDocs</p>
+            <p class="mb-4">Questions? Email us at <a href="mailto:contact@foreverdocs.gmail.com" class="text-gold hover:underline">contact@foreverdocs.gmail.com</a></p>
+            <p>&copy; 2025 ForeverDocs. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
+
